@@ -10,4 +10,4 @@ Open items and known gaps.
 - Retry/fallback across the two Gemini models has only been tested for single-model failures.
 
 ## Housekeeping
-- `package.json` pins next/react/typescript to `latest`.
+- `package.json` sets react/typescript to `latest`, so installs can drift.

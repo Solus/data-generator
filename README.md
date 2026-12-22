@@ -59,4 +59,4 @@ npm run lint    # check the code with ESLint
 
 Next.js (App Router), React, TypeScript and Tailwind CSS.
 
-Working on the code with Claude Code? See [CLAUDE.md](CLAUDE.md). Planned improvements and open questions are in [BACKLOG.md](BACKLOG.md).
+Working on the code with Claude Code? See [CLAUDE.md](CLAUDE.md). Where the project stands is in [docs/STATUS.md](docs/STATUS.md), planned improvements and open questions in [docs/BACKLOG.md](docs/BACKLOG.md).

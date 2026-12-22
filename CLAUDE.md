@@ -36,4 +36,9 @@ A small Next.js (App Router, TypeScript, Tailwind v4) tool that generates test d
 - ESLint 9 with the flat config in `eslint.config.mjs` (don't re-add a legacy `.eslintrc`; with ESLint 8 it made `next lint` crash). `eslint-config-next` is pinned to match the Next version.
 - Translation strings are typed as `typeof en`, so a key missing from `src/locales/en.ts` is a compile error; `hr.ts` must have the same keys.
 - Tailwind 4 is configured in CSS (`globals.css`) plus `postcss.config.mjs`; there is no `tailwind.config`.
-- `package.json` uses `latest` for next/react/typescript, so installs can drift.
+- `package.json` uses `latest` for react/typescript, so installs can drift.
+
+## Project docs
+
+- `docs/STATUS.md`: where the project stands and what is next
+- `docs/BACKLOG.md`: everything to do later
